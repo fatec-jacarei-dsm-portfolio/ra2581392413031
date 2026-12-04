@@ -134,6 +134,20 @@
             color: #007bff;
         }
 
+        .education-section {
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 1200px;
+            background-color: white;
+            padding: 24px 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+
+        .education-section h2 { margin-top: 0; }
+        .project-info .project-period { font-weight: 600; }
+
         /* --- NOVOS ESTILOS PARA A SEÇÃO DE PROJETOS --- */
 
         .projects-section {
@@ -263,9 +277,14 @@
         <div class="social-links">
             <a href="https://github.com/fatec-jacarei-dsm-portfolio/ra2581392413031" target="_blank" title="GitHub">GH</a>
             <a href="https://www.linkedin.com/in/mauricio-cepinho-b8735269/" target="_blank" title="LinkedIn">IN</a>
-            <a href="mauriciocepinho@gmail.com" target="_blank" title="Email">@</a>
         </div>
     </div>
+
+    <section class="education-section" aria-labelledby="education-heading">
+        <h2 id="education-heading" data-en="Education">Formação acadêmica</h2>
+        <p><strong data-en="Technical qualification in Computer Networks">Técnico em Redes de Computadores</strong><br>ETEC Cônego José Bento</p>
+        <p><strong data-en="Multiplatform Software Development — in progress">Desenvolvimento de Software Multiplataforma — em andamento</strong><br>Fatec Jacareí</p>
+    </section>
 
     <section class="projects-section">
         <h2 data-en="Academic Projects">Projetos Acadêmicos</h2>
@@ -275,8 +294,10 @@
             <a href="https://github.com/maucepinho/golden-hive" target="_blank" rel="noopener noreferrer" class="project-card">
                 <img src="projeto-golden.png" alt="Banner do projeto Golden Hive Solutions" data-en-alt="Golden Hive Solutions project banner">
                 <div class="project-info">
-                    <h3 data-en="1st Semester — Golden Hive Solutions">1º Semestre — Golden Hive Solutions</h3>
+                    <h3>Golden Hive Solutions</h3>
+                    <p class="project-period" data-en="1DSM - 1st semester 2024">1DSM - 1º Sem. 2024</p>
                     <p data-en="Educational website introducing the Scrum agile framework.">Sistema web didático para apresentar a metodologia ágil Scrum.</p>
+                    <p class="project-contribution"><strong data-en="Personal contribution:">Contribuição pessoal:</strong> <span data-en="I developed the PostgreSQL database and project documentation.">Desenvolvi o banco de dados em PostgreSQL e a documentação do projeto.</span></p>
                     <div class="project-tags">
                         <span class="tag">Javascript</span>
                         <span class="tag">HTML5</span>
@@ -289,8 +310,10 @@
             <a href="https://gitlab.com/abp2-crewtech/crewtech" target="_blank" rel="noopener noreferrer" class="project-card">
                 <img src="projeto-nutrime.png" alt="Banner do projeto NutriMe" data-en-alt="NutriMe project banner">
                 <div class="project-info">
-                    <h3 data-en="2nd Semester — NutriMe">2º Semestre — NutriMe</h3>
+                    <h3>NutriMe</h3>
+                    <p class="project-period" data-en="2DSM - 2nd semester 2024">2DSM - 2º Sem. 2024</p>
                     <p data-en="Food and nutrition management platform that lets users log meals, track nutrition goals, and receive nutritional guidance.">Gerenciamento de alimentação e nutrição, permite que os usuários registrem refeições, monitorem metas nutricionais e tenham acompanhamento nutricional.</p>
+                    <p class="project-contribution"><strong data-en="Personal contribution:">Contribuição pessoal:</strong> <span data-en="I developed the database and assisted with backend development.">Desenvolvi o banco de dados e auxiliei no desenvolvimento do backend.</span></p>
                     <div class="project-tags">
                         <span class="tag">React</span>
                         <span class="tag">Typescript</span>
@@ -305,8 +328,10 @@
             <a href="https://github.com/storm-access-abp/qli-mate" target="_blank" rel="noopener noreferrer" class="project-card">
                 <img src="projeto-qclimate.png" alt="Banner do projeto Qli-mate" data-en-alt="Qli-mate project banner">
                 <div class="project-info">
-                    <h3 data-en="3rd Semester — Qli-mate">3º Semestre — Qli-mate</h3>
+                    <h3>Qli-mate</h3>
+                    <p class="project-period" data-en="3DSM - 1st semester 2025">3DSM - 1º Sem. 2025</p>
                     <p data-en="Platform for weather monitoring and preventing risks related to extreme wind events.">Plataforma para monitoramento climático e prevenção de riscos associados a eventos de vento extremo.</p>
+                    <p class="project-contribution"><strong data-en="Personal contribution:">Contribuição pessoal:</strong> <span data-en="I developed the database and assisted with frontend development.">Desenvolvi o banco de dados e auxiliei no desenvolvimento do frontend.</span></p>
                     <div class="project-tags">
                         <span class="tag">NextJS</span>
                         <span class="tag">TailwindCSS</span>
@@ -321,8 +346,10 @@
             <a href="https://github.com/Steel-Hard/OnAlertas" target="_blank" rel="noopener noreferrer" class="project-card">
                 <img src="projeto-onalertas.jpg" alt="Símbolo de alerta do projeto OnAlertas" data-en-alt="OnAlertas warning symbol" class="project-image">
                 <div class="project-info">
-                    <h3 data-en="4th Semester — OnAlertas">4º Semestre — OnAlertas</h3>
+                    <h3>OnAlertas</h3>
+                    <p class="project-period" data-en="4DSM - 2nd semester 2025">4DSM - 2º Sem. 2025</p>
                     <p data-en="Web application for managing urban alerts, tracking incidents, and viewing key metrics on a dashboard.">Sistema web para gerenciar alertas urbanos, acompanhar ocorrências e visualizar indicadores em um dashboard.</p>
+                    <p class="project-contribution"><strong data-en="Personal contribution:">Contribuição pessoal:</strong> <span data-en="I developed the database, assisted with backend development, and contributed to the project documentation in the README.">Desenvolvi o banco de dados, auxiliei no desenvolvimento do backend e contribuí para a documentação do projeto no README.</span></p>
                     <div class="project-tags">
                         <span class="tag">React</span>
                         <span class="tag">TypeScript</span>
@@ -339,8 +366,10 @@
             <a href="https://github.com/Steel-Hard/Kicker_IQ" target="_blank" rel="noopener noreferrer" class="project-card">
                 <img src="projeto-kicker-iq.jpg" alt="Banner Kicker IQ App" data-en-alt="Kicker IQ App banner" class="project-image">
                 <div class="project-info">
-                    <h3 data-en="5th Semester — Kicker_IQ">5º Semestre — Kicker_IQ</h3>
+                    <h3>Kicker_IQ</h3>
+                    <p class="project-period" data-en="5DSM - 1st semester 2026">5DSM - 1º Sem. 2026</p>
                     <p data-en="Intelligent system for analyzing soccer players' physical performance and supporting coaching staff decisions.">Sistema inteligente para analisar o desempenho físico de atletas de futebol e apoiar decisões da comissão técnica.</p>
+                    <p class="project-contribution"><strong data-en="Personal contribution:">Contribuição pessoal:</strong> <span data-en="I developed the database, assisted with backend development, and contributed to updating the README documentation.">Desenvolvi o banco de dados, auxiliei no desenvolvimento do backend e contribuí para a atualização da documentação no README.</span></p>
                     <div class="project-tags">
                         <span class="tag">Next.js</span>
                         <span class="tag">TypeScript</span>
@@ -360,8 +389,10 @@
             <a href="https://github.com/Steel-Hard/ProconChat_Jacarei" target="_blank" rel="noopener noreferrer" class="project-card">
                 <img src="projeto-proconchat-jacarei.jpg" alt="Logotipo PROCON SP Jacareí" data-en-alt="PROCON SP Jacareí logo" class="project-image">
                 <div class="project-info">
-                    <h3 data-en="6th Semester — ProconChat_Jacarei">6º Semestre — ProconChat_Jacarei</h3>
+                    <h3>ProconChat_Jacarei</h3>
+                    <p class="project-period" data-en="6DSM - 2nd semester 2026">6DSM - 2º Sem. 2026</p>
                     <p data-en="WhatsApp chatbot that provides consumer guidance and schedules in-person appointments at PROCON in Jacareí.">Chatbot via WhatsApp para orientar consumidores e agendar atendimentos presenciais no PROCON de Jacareí.</p>
+                    <p class="project-contribution"><strong data-en="Personal contribution:">Contribuição pessoal:</strong> <span data-en="I wrote the project documentation.">Elaborei a documentação do projeto.</span></p>
                     <div class="project-tags">
                         <span class="tag">React</span>
                         <span class="tag">TypeScript</span>
